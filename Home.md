@@ -5,7 +5,7 @@
   <img src="https://placehold.co/1200x200/0a1931/FFFFFF?text=📚+Documentação+Web+Analyzer+2025" alt="Documentation Banner" style="border-radius: 10px; border: 3px solid #238636;">
 
   ![Doc Version](https://img.shields.io/badge/Documentation%20Version-2.1.0-8dc891?style=for-the-badge)
-  ![Last Updated](https://img.shields.io/badge/Updated-2025--03--15-44cc11?style=for-the-badge&logo=github)
+  ![Last Updated](https://img.shields.io/badge/Updated-2025--02--20-44cc11?style=for-the-badge&logo=github)
 
   <br>
   
